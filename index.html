@@ -281,7 +281,7 @@
     <h1 class="title">AI Researcher &amp; AI Program Leader</h1>
     <p class="subtitle">Multilingual LLM deployment · distribution shift · reinforcement learning for AI systems</p>
     <div class="hero-links">
-      <a class="pill" href="#publications">Read the paper →</a>
+      <a class="pill" href="#publications">Read the papers →</a>
       <a class="pill" href="https://orcid.org/0009-0009-4138-7698" target="_blank" rel="noopener">ORCID</a>
       <a class="pill" href="https://github.com/mohib-fatima" target="_blank" rel="noopener">GitHub</a>
       <a class="pill" href="mailto:mohib.fatima.edu@gmail.com">Email</a>
@@ -318,7 +318,7 @@
     <h2 style="font-size:14px; font-family:'IBM Plex Mono',monospace; text-transform:uppercase; letter-spacing:0.1em; color:var(--muted-2); margin-bottom:28px; font-weight:400;">About</h2>
     <div class="about">
       <p>I study how deployed multilingual LLM systems drift from benchmark behavior once real-world feedback loops take over. My current research formalizes this as <b style="color:var(--text)">Feedback-Induced Distribution Shift (FIDS)</b> — three related failure patterns I observed directly while directing AI and data programs at Google across 30+ languages and 100+ product markets — and proposes reinforcement-learning-based adaptation strategies to address them.</p>
-      <p>I'm also developing a second paper on the gap between engagement and accuracy in LLM-mediated search for high-stakes queries.</p>
+      <p>My second paper, Triangulation Collapse, looks at the gap between engagement and accuracy in LLM-mediated search for high-stakes queries. It includes a controlled test on one model that found no effect, which I report as a null result.</p>
       <p>Before moving into research, I spent a decade in AI program leadership at Google and in Microsoft-adjacent roles, and I currently lead product and technology at an AI health-tech startup. My long-term goal is to found a research-driven AI company.</p>
     </div>
   </div>
@@ -337,7 +337,7 @@
     </div>
 
     <h2 style="font-size:14px; font-family:'IBM Plex Mono',monospace; text-transform:uppercase; letter-spacing:0.1em; color:var(--muted-2); margin:64px 0 8px; font-weight:400;">The FIDS Taxonomy</h2>
-    <p style="color:var(--muted); max-width:65ch; margin-top:12px;">Three failure patterns that emerge when human feedback loops govern multilingual LLM deployment, formalized with propositions and proofs in the FIDS paper.</p>
+    <p style="color:var(--muted); max-width:65ch; margin-top:12px;">Three failure patterns that emerge when human feedback loops govern multilingual LLM deployment, formalized with short formal models and proofs in the FIDS paper.</p>
     <div class="tax-grid">
       <div class="tax-card">
         <div class="tax-code">AME</div>
@@ -347,12 +347,12 @@
       <div class="tax-card">
         <div class="tax-code">ADL</div>
         <div class="tax-name">Aspirational Deferral Lock</div>
-        <div class="tax-desc">Once a metric crosses a "good enough" threshold, the underlying backlog gets deprioritized indefinitely — the target becomes the ceiling.</div>
+        <div class="tax-desc">Fixes for locales that carry zero weight in the prioritization objective are never selected by a greedy scheduler, however real and severe the problem is.</div>
       </div>
       <div class="tax-card">
         <div class="tax-code">LRLC</div>
         <div class="tax-name">Low-Resource Locale Collapse</div>
-        <div class="tax-desc">Locales that start behind receive proportionally less correction each cycle, so the gap compounds round over round instead of closing.</div>
+        <div class="tax-desc">When quality in a locale falls, human feedback falls with it and the share of model-generated data rises, which lowers quality further.</div>
       </div>
     </div>
   </div>
@@ -365,39 +365,25 @@
 <h2 style="font-size:14px; font-family:'IBM Plex Mono',monospace; text-transform:uppercase; letter-spacing:0.1em; color:var(--muted-2); margin-bottom:28px; font-weight:400;">Publications</h2>
 
 <div class="pub">
-
 <span class="pub-status">Preprint · DOI live</span>
-
 <div class="pub-title">Feedback-Induced Distribution Shift in Multilingual LLM Deployment: Evidence, Characterization, and RL-Based Adaptation Strategies</div>
-
-<div class="pub-meta">Mohib Fatima. Independent Researcher, 2026. · License: CC BY 4.0</div>
-
+<div class="pub-meta">Mohib Fatima. Independent Researcher, 2026 (revised November 2026). · License: CC BY 4.0</div>
+<div class="pub-meta" style="margin-top:8px;">Short formal models and proofs for three deployment failure patterns, plus an empirical illustration on public NLLB-200 and FLORES-200 data. The adaptation framework (RLSD) is a design proposal, and its worst-case bound is a conjecture.</div>
 <div class="pub-links">
-
-<a href="https://doi.org/10.5281/zenodo.22216765" target="_blank" rel="noopener">doi.org/10.5281/zenodo.22216765 →</a>
-
+<a href="https://doi.org/10.5281/zenodo.21728188" target="_blank" rel="noopener">doi.org/10.5281/zenodo.21728188 →</a>
 <a href="https://github.com/mohib-fatima/fids-llm-deployment" target="_blank" rel="noopener">Code &amp; source →</a>
-
 </div>
-
 </div>
 
 <div class="pub">
-
 <span class="pub-status">Preprint · DOI live</span>
-
 <div class="pub-title">Triangulation Collapse: How LLM-Mediated Search Removes the User's Last Line of Defense in High-Stakes Queries</div>
-
-<div class="pub-meta">Mohib Fatima. Independent Researcher, 2026. · License: CC BY 4.0</div>
-
+<div class="pub-meta">Mohib Fatima. Independent Researcher, 2026 (revised November 2026). · License: CC BY 4.0</div>
+<div class="pub-meta" style="margin-top:8px;">A formal model of how LLM-mediated search can remove the user's ability to compare sources, with one controlled test on a single model (288 outputs) that found no dilution effect. The mitigation framework (SARI) is a design only.</div>
 <div class="pub-links">
-
-<a href="https://doi.org/10.5281/zenodo.22182822" target="_blank" rel="noopener">doi.org/10.5281/zenodo.22182822 →</a>
-
+<a href="https://doi.org/10.5281/zenodo.22182821" target="_blank" rel="noopener">doi.org/10.5281/zenodo.22182821 →</a>
 <a href="https://github.com/mohib-fatima/tc-paper" target="_blank" rel="noopener">Code &amp; source →</a>
-
 </div>
-
 </div>
 
 </div>
